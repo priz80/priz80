@@ -48,7 +48,7 @@
 ## 💼 Work Experience
 
 **Fullstack Developer (Freelance / Self-Employed)**  
-*April 2023 — Present (3 years 7 months)*
+*April 2023 — Present (3 years 9 months)*
 
 ### Responsibilities:
 - Designing architecture and developing full-cycle web applications from concept to production
