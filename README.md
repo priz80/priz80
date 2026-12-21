@@ -29,7 +29,7 @@
 
 ## 📬 Contacts
 
-- **Email:** [priz8090@gmail.com](mailto:priz8090@gmail.com)
+- **Email:** [priz8090+githab@gmail.com](mailto:priz8090+githab@gmail.com)
 - **Telegram:** [@Igor_chernenko](https://t.me/Igor_chernenko)
 
 ---
